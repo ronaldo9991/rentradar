@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(3, 7, 18, 0.98), rgba(9, 13, 25, 0.97) 45%, rgba(4, 20, 24, 0.98)),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.026) 0 1px, transparent 1px 72px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0 1px, transparent 1px 72px);
+  color: #e5edf8;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.glass {
+  background: rgba(9, 15, 31, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.panel {
+  background: rgba(8, 13, 26, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.control {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.radar-disc {
+  background:
+    linear-gradient(90deg, transparent 49%, rgba(56, 232, 255, 0.28) 50%, transparent 51%),
+    linear-gradient(0deg, transparent 49%, rgba(56, 232, 255, 0.22) 50%, transparent 51%),
+    repeating-radial-gradient(circle, rgba(56, 232, 255, 0.35) 0 1px, transparent 1px 32px),
+    conic-gradient(from 210deg, rgba(124, 247, 178, 0.45), transparent 22%, rgba(56, 232, 255, 0.08) 34%, transparent 55%);
+}
